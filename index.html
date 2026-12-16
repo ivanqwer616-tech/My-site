@@ -1,0 +1,183 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NEON SPACE</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #080812;
+    color: white;
+    min-height: 100vh;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+    background: #101020;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #a855f7;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+nav a:hover {
+    color: #a855f7;
+}
+
+.hero {
+    text-align: center;
+    padding: 130px 20px;
+}
+
+.hero h1 {
+    font-size: 55px;
+    margin-bottom: 20px;
+    background: linear-gradient(90deg, #a855f7, #06b6d4);
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.hero p {
+    color: #aaa;
+    font-size: 18px;
+    margin-bottom: 35px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 15px 35px;
+    background: linear-gradient(90deg, #9333ea, #2563eb);
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    transition: 0.3s;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.btn:hover {
+    transform: scale(1.08);
+    box-shadow: 0 0 25px #9333ea;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    padding: 30px 20px 80px;
+}
+
+.card {
+    background: #151526;
+    padding: 35px;
+    width: 260px;
+    border-radius: 20px;
+    text-align: center;
+    border: 1px solid #292944;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    border-color: #a855f7;
+}
+
+.card h2 {
+    color: #a855f7;
+    margin-bottom: 15px;
+}
+
+.card p {
+    color: #aaa;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #666;
+    background: #101020;
+}
+
+@media(max-width: 600px) {
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">NEON SPACE</div>
+    <nav>
+        <a href="#home">Главная</a>
+        <a href="#about">О нас</a>
+        <a href="#contacts">Контакты</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <h1>БУДУЩЕЕ УЖЕ ЗДЕСЬ</h1>
+    <p>Добро пожаловать в мир современных технологий!</p>
+    <button class="btn" onclick="hello()">Начать</button>
+</section>
+
+<section class="cards" id="about">
+
+    <div class="card">
+        <h2>🚀 Скорость</h2>
+        <p>Быстрый и современный дизайн для твоих проектов.</p>
+    </div>
+
+    <div class="card">
+        <h2>💎 Стиль</h2>
+        <p>Красивый интерфейс с неоновыми эффектами.</p>
+    </div>
+
+    <div class="card">
+        <h2>🔥 Возможности</h2>
+        <p>Создавай, развивайся и воплощай идеи.</p>
+    </div>
+
+</section>
+
+<footer id="contacts">
+    © 2026 NEON SPACE | Все права защищены
+</footer>
+
+<script>
+function hello() {
+    alert("Добро пожаловать в NEON SPACE! 🚀");
+}
+</script>
+
+</body>
+</html>
